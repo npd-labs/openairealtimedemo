@@ -330,7 +330,8 @@ const App = () => {
     const url = 'https://api.openai.com/v1/realtime/sessions';
     // TODO: Move this to environment variables or secure backend
     // SECURITY WARNING: Never commit API keys to version control
-    const OPENAI_API_KEY = process.env.OPENAI_API_KEY || 'YOUR_OPENAI_API_KEY_HERE';
+    // IMPORTANT: Replace 'YOUR_OPENAI_API_KEY_HERE' with your actual API key
+    const OPENAI_API_KEY = 'YOUR_OPENAI_API_KEY_HERE';
 
     const body = {
       model: 'gpt-4o-mini-realtime-preview-2024-12-17',
